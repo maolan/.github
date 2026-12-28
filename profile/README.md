@@ -32,6 +32,15 @@ Maolan is a free, open-source DAW built in Rust, focused on recording, editing, 
 | [`vocal`](https://github.com/maolan/vocal) | Vocal manipulation based on RVC |
 | [`widgets`](https://github.com/maolan/widgets) | Reusable UI widgets |
 | [`baseview`](https://github.com/maolan/baseview) | Fork of baseview with FreeBSD support |
+| [`asio`](https://github.com/maolan/asio) | Clean-room ASIO host implementation |
+| [`clap`](https://github.com/maolan/clap) | CLAP plugin runtime |
+| [`clap-validator`](https://github.com/maolan/clap-validator) | Automatic CLAP validation and testing tool |
+| [`llama`](https://github.com/maolan/llama) | Llama 3 inference with Burn |
+| [`pitch`](https://github.com/maolan/pitch) | Neural pitch detection and correction |
+| [`player`](https://github.com/maolan/player) | Audio player |
+| [`timestretch`](https://github.com/maolan/timestretch) | Pure-Rust audio time-stretching library |
+| [`vespa`](https://github.com/maolan/vespa) | Pure-Rust VESPA/M0TET vocal-ensemble separation |
+| [`.github`](https://github.com/maolan/.github) | Organization profile |
 | [`devops`](https://github.com/maolan/devops) | Maolan DevOps |
 | [`site`](https://github.com/maolan/site) | Project website and documentation |
 
