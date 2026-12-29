@@ -26,7 +26,7 @@ Maolan is a free, open-source DAW built in Rust, focused on recording, editing, 
 | [`generate`](https://github.com/maolan/generate) | Maolan AI for generating music |
 | [`doc`](https://github.com/maolan/doc) | Documentation source |
 | [`lv2`](https://github.com/maolan/lv2) | Maolan LV2 hosting crate |
-| [`plugin-host`](https://github.com/maolan/maolan/tree/main/plugin-host) | Out-of-process plugin host |
+| [`plugin-host`](https://github.com/maolan/plugin-host) | Out-of-process plugin host |
 | [`plugin-protocol`](https://github.com/maolan/plugin-protocol) | Shared IPC protocol for out-of-process plugin hosting |
 | [`trainer`](https://github.com/maolan/trainer) | NAM trainer |
 | [`vocal`](https://github.com/maolan/vocal) | Vocal manipulation based on RVC |
